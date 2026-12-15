@@ -5,9 +5,104 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Motto Architecture Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500;600;700&family=Vend+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
-    <div id="app"></div>
+    <header class="header">
+      <div class="header__container container">
+        <div class="header__bar">
+          <a href="#" class="header__logo" aria-label="MOTTO Home">
+            <img src="./icons/logo.svg" alt="MOTTO" width="112" height="34" />
+          </a>
+
+          <nav class="header__nav" id="header-nav" aria-label="Main navigation">
+            <ul class="header__menu">
+              <li class="header__item">
+                <a href="#projects" class="header__link">PROJECTS</a>
+              </li>
+              <li class="header__item">
+                <a href="#philosophy" class="header__link">PHILOSOPHY</a>
+              </li>
+              <li class="header__item">
+                <a href="#journal" class="header__link">JOURNAL</a>
+              </li>
+              <li class="header__item">
+                <a href="#studio" class="header__link">STUDIO</a>
+              </li>
+              <li class="header__item">
+                <a href="#contact" class="header__link">CONTACT</a>
+              </li>
+            </ul>
+          </nav>
+
+          <button
+            class="header__burger"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="header-nav"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero__bg" aria-hidden="true">
+          <img
+            src="./images/hero-architecture.jpg"
+            alt=""
+            width="1440"
+            height="900"
+          />
+        </div>
+
+        <div class="hero__container container">
+          <div class="hero__tags">
+            <span>ARCHITECTURE.</span>
+            <span>DESIGN.</span>
+            <span>PLANNING.</span>
+          </div>
+
+          <h1 class="hero__title">
+            WHERE<br />
+            <span>VISION</span><br />
+            TAKES<br />
+            SHAPE
+          </h1>
+
+          <div class="hero__actions">
+            <a href="#contact" class="hero__btn">
+              <span>LET'S BUILD TOGETHER</span>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 16 16"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
     <script type="module" src="/src/js/main.js"></script>
   </body>
 </html>
