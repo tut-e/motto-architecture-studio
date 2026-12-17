@@ -1,0 +1,130 @@
+@use "../base/vars" as *;
+@use "../base/mixins" as *;
+
+.footer {
+  background-color: #363c46;
+  color: $text-light;
+  font-family: $font-main;
+  padding: 100px 0 64px;
+
+  @include tablet {
+    padding: 80px 0 56px;
+  }
+
+  @include mobile {
+    padding: 60px 0 48px;
+  }
+
+  &__top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    margin-bottom: 80px;
+
+    @include tablet {
+      margin-bottom: 64px;
+    }
+
+    @include mobile {
+      flex-direction: column;
+      gap: 24px;
+      margin-bottom: 48px;
+    }
+  }
+
+  &__heading {
+    flex-shrink: 0;
+  }
+
+  &__label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: $font-main;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: $text-muted-light;
+    text-decoration: none;
+    margin-bottom: 12px;
+    transition: color 0.3s ease;
+
+    &:hover {
+      color: $text-light;
+    }
+  }
+
+  &__title {
+    font-family: $font-heading;
+    font-size: 48px;
+    font-weight: 600;
+    line-height: 1.05;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: #dcdcd8;
+
+    @include tablet {
+      font-size: 40px;
+    }
+
+    @include mobile {
+      font-size: 36px;
+    }
+  }
+
+  &__desc {
+    max-width: 580px;
+    font-family: $font-main;
+    font-size: 16px;
+    line-height: 1.6;
+    color: $text-muted-light;
+
+    @include tablet {
+      max-width: 460px;
+      font-size: 15px;
+    }
+
+    @include mobile {
+      max-width: 100%;
+    }
+  }
+
+  &__socials {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    @include mobile {
+      gap: 28px;
+    }
+
+    a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #dcdcd8;
+      opacity: 0.85;
+      transition:
+        opacity 0.3s ease,
+        transform 0.3s ease,
+        color 0.3s ease;
+
+      &:hover {
+        opacity: 1;
+        color: $text-light;
+        transform: translateY(-2px);
+      }
+    }
+
+    svg {
+      width: 24px;
+      height: 24px;
+    }
+  }
+}
