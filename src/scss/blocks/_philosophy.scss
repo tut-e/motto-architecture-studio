@@ -1,0 +1,104 @@
+@use "../base/vars" as *;
+@use "../base/mixins" as *;
+
+.philosophy {
+  background-color: $bg-primary;
+  color: $text-dark;
+  font-family: $font-main;
+  padding-top: 100px;
+
+  @include tablet {
+    padding-top: 80px;
+  }
+
+  @include mobile {
+    padding-top: 60px;
+  }
+
+  &__top {
+    display: flex;
+    flex-direction: row-reverse; // На ПК и планшете заголовок справа, а описание слева
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 48px;
+    margin-bottom: 80px;
+
+    @include tablet {
+      gap: 32px;
+      margin-bottom: 60px;
+    }
+
+    @include mobile {
+      flex-direction: column; // На мобильном заголовок сверху, описание под ним
+      gap: 24px;
+      margin-bottom: 40px;
+    }
+  }
+
+  &__heading {
+    flex: 0 0 380px; // Ширина колонки заголовка выровнена по сетке макета
+
+    @include tablet {
+      flex: 0 0 280px;
+    }
+
+    @include mobile {
+      flex: none;
+      width: 100%;
+    }
+  }
+
+  &__label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: $font-main;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba($text-dark, 0.72);
+    text-decoration: none;
+    margin-bottom: 12px;
+    transition: color 0.3s ease;
+
+    &:hover {
+      color: $text-dark;
+    }
+  }
+
+  &__title {
+    font-family: $font-heading;
+    font-size: 48px;
+    font-weight: 600;
+    line-height: 1.05;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: #363c46; // Темно-графитовый цвет заголовка как на макете
+
+    @include tablet {
+      font-size: 40px;
+    }
+
+    @include mobile {
+      font-size: 36px;
+    }
+  }
+
+  &__desc {
+    max-width: 580px;
+    font-family: $font-main;
+    font-size: 16px;
+    line-height: 1.6;
+    color: rgba($text-dark, 0.85);
+
+    @include tablet {
+      max-width: 440px;
+      font-size: 15px;
+    }
+
+    @include mobile {
+      max-width: 100%;
+    }
+  }
+}
